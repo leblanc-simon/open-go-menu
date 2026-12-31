@@ -383,6 +383,10 @@ La version vient du dernier tag git, injectée par
 `-ldflags "-X main.version=…"` ; sans tag, `develop`. Les binaires de release sont
 compilés avec `-trimpath -s -w` et `CGO_ENABLED=0`.
 
+Pousser un tag (`1.2.3` ou `v1.2.3`) déclenche `.github/workflows/release.yml` :
+`make test`, puis `make release version=<tag>`, puis une release GitHub portant
+les binaires.
+
 ## Évolutions prévues
 
 Voir le cahier des charges §7 (articles récurrents, nombre de convives…). La table
